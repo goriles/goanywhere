@@ -21,8 +21,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/riceriley59/goanywhere/internal/core"
-	"github.com/riceriley59/goanywhere/internal/core/factory"
+	"github.com/goriles/goanywhere/internal/core"
+	"github.com/goriles/goanywhere/internal/core/factory"
 )
 
 // Ensure Plugin implements core.Plugin interface

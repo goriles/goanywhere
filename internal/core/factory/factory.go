@@ -19,7 +19,7 @@ import (
 	"sort"
 	"sync"
 
-	"github.com/riceriley59/goanywhere/internal/core"
+	"github.com/goriles/goanywhere/internal/core"
 )
 
 // PluginFactory creates plugins by name

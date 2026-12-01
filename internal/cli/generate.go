@@ -22,12 +22,12 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/riceriley59/goanywhere/internal/core"
-	"github.com/riceriley59/goanywhere/internal/core/factory"
+	"github.com/goriles/goanywhere/internal/core"
+	"github.com/goriles/goanywhere/internal/core/factory"
 
 	// Register plugins
-	_ "github.com/riceriley59/goanywhere/plugins/cgo"
-	_ "github.com/riceriley59/goanywhere/plugins/python"
+	_ "github.com/goriles/goanywhere/plugins/cgo"
+	_ "github.com/goriles/goanywhere/plugins/python"
 )
 
 type generateOptions struct {

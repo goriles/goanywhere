@@ -21,8 +21,8 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/riceriley59/goanywhere/internal/core"
-	"github.com/riceriley59/goanywhere/internal/core/factory"
+	"github.com/goriles/goanywhere/internal/core"
+	"github.com/goriles/goanywhere/internal/core/factory"
 )
 
 type buildOptions struct {

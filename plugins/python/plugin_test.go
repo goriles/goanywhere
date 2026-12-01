@@ -20,7 +20,7 @@ import (
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
 
-	"github.com/riceriley59/goanywhere/internal/core"
+	"github.com/goriles/goanywhere/internal/core"
 )
 
 var _ = Describe("Plugin", func() {

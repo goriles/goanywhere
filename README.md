@@ -1,8 +1,8 @@
 # GoAnywhere
 
-[![CI](https://github.com/riceriley59/goanywhere/actions/workflows/ci.yaml/badge.svg)](https://github.com/riceriley59/goanywhere/actions/workflows/ci.yaml)
-[![Go Report Card](https://goreportcard.com/badge/github.com/riceriley59/goanywhere)](https://goreportcard.com/report/github.com/riceriley59/goanywhere)
-[![Coverage Status](https://coveralls.io/repos/github/riceriley59/goanywhere/badge.svg?branch=main)](https://coveralls.io/github/riceriley59/goanywhere?branch=main)
+[![CI](https://github.com/goriles/goanywhere/actions/workflows/ci.yaml/badge.svg)](https://github.com/goriles/goanywhere/actions/workflows/ci.yaml)
+[![Go Report Card](https://goreportcard.com/badge/github.com/goriles/goanywhere)](https://goreportcard.com/report/github.com/goriles/goanywhere)
+[![Coverage Status](https://coveralls.io/repos/github/goriles/goanywhere/badge.svg?branch=main)](https://coveralls.io/github/goriles/goanywhere?branch=main)
 [![License: Apache 2.0](https://img.shields.io/badge/license-apache%202.0-blue.svg)](https://opensource.org/licenses/apache-2-0)
 
 Generate language bindings for your Go libraries to use them from Python, C, and other languages.
@@ -20,13 +20,13 @@ GoAnywhere parses your Go packages and generates wrapper code that exposes your 
 ## Installation
 
 ```bash
-go install github.com/riceriley59/goanywhere/cmd/goanywhere@latest
+go install github.com/goriles/goanywhere/cmd/goanywhere@latest
 ```
 
 Or build from source:
 
 ```bash
-git clone https://github.com/riceriley59/goanywhere.git
+git clone https://github.com/goriles/goanywhere.git
 cd goanywhere
 make build
 ```

@@ -17,7 +17,7 @@ package python
 import (
 	"fmt"
 
-	"github.com/riceriley59/goanywhere/internal/core"
+	"github.com/goriles/goanywhere/internal/core"
 )
 
 // PyType represents a Python ctypes type

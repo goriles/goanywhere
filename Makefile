@@ -9,8 +9,8 @@ GIT_SHA 		:= $(shell git rev-parse --short HEAD)
 GIT_TAG_LAST 	:= $(shell git tag --list 'v*' --sort=-v:refname | head -n 1)
 
 ## GO Flags
-GO_LDFLAGS  := -ldflags "-X github.com/riceriley59/goanywhere/internal/version.GIT_SHA=$(GIT_SHA) \
-	-X github.com/riceriley59/goanywhere/internal/version.VERSION=$(VERSION)"
+GO_LDFLAGS  := -ldflags "-X github.com/goriles/goanywhere/internal/version.GIT_SHA=$(GIT_SHA) \
+	-X github.com/goriles/goanywhere/internal/version.VERSION=$(VERSION)"
 GOFLAGS 	:= -mod=vendor
 
 
