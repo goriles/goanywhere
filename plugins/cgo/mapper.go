@@ -17,7 +17,7 @@ package cgo
 import (
 	"fmt"
 
-	"github.com/riceriley59/goanywhere/internal/core"
+	"github.com/goriles/goanywhere/internal/core"
 )
 
 // CType represents a C type with associated metadata

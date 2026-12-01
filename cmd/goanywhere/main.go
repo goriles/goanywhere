@@ -15,7 +15,7 @@
 package main
 
 import (
-	"github.com/riceriley59/goanywhere/internal/cli"
+	"github.com/goriles/goanywhere/internal/cli"
 	"os"
 )
 

@@ -20,7 +20,7 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/riceriley59/goanywhere/internal/version"
+	"github.com/goriles/goanywhere/internal/version"
 )
 
 type ExitCode int

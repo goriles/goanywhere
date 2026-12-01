@@ -1,4 +1,4 @@
-module github.com/riceriley59/goanywhere
+module github.com/goriles/goanywhere
 
 go 1.25.6
 

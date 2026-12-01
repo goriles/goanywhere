@@ -22,9 +22,9 @@ import (
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
 
-	"github.com/riceriley59/goanywhere/internal/core"
-	"github.com/riceriley59/goanywhere/plugins/cgo"
-	"github.com/riceriley59/goanywhere/plugins/python"
+	"github.com/goriles/goanywhere/internal/core"
+	"github.com/goriles/goanywhere/plugins/cgo"
+	"github.com/goriles/goanywhere/plugins/python"
 )
 
 func TestIntegration(t *testing.T) {
